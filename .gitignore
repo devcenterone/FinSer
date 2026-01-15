@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+appsettings.Development.json
+*.user
+*.suo
+*.sln.docstates
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
